@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechRoom — Agendamento</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div class="login-overlay" id="loginOverlay">
+  <div class="login-card">
+    <h2>TechRoom</h2>
+
+    <input type="text" id="loginName" placeholder="Seu nome">
+    <input type="password" id="loginPassword" placeholder="Senha">
+
+    <button id="btnLogin">Entrar</button>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <h2>💻 TechRoom</h2>
+
+  <div>
+    👤 <span id="userChipName">Visitante</span>
+    <button id="btnLogout">Sair</button>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main>
+
+  <h3>Sala de Informática</h3>
+
+  <!-- STATS -->
+  <div>
+    <p>Livres: <span id="statFree">0</span></p>
+    <p>Minhas: <span id="statMine">0</span></p>
+  </div>
+
+  <!-- SEMANA -->
+  <div class="schedule-header-bar">
+  <button id="prevWeek">⬅</button>
+
+  <span id="weekLabel" style="font-size:18px; font-weight:bold;">
+    Semana: --
+  </span>
+
+  <button id="nextWeek">➡</button>
+</div>
+
+  <!-- GRID -->
+  <div id="scheduleGrid" class="schedule-grid"></div>
+
+  <!-- RESERVAS -->
+  <h3>📌 Minhas Reservas</h3>
+
+  <div id="bookingsList"></div>
+
+  <div id="emptyMessage">
+    Nenhuma reserva ainda
+  </div>
+
+</main>
+
+<!-- MODAL -->
+<div id="modalOverlay" class="modal-overlay">
+  <div class="modal-box">
+    <h3>Agendar Aula</h3>
+
+    <p id="modalTime"></p>
+
+    <input id="subjectInput" placeholder="Matéria" />
+
+    <div class="modal-actions">
+      <button id="btnConfirm">Confirmar</button>
+      <button id="btnCancel">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
